@@ -5,12 +5,7 @@
 > ⚠️ **페이지를 추가하거나 삭제하면 반드시 `_Sidebar`(목차)도 같이 고쳐야 합니다.**
 > GitHub Wiki는 새 페이지를 자동으로 목차에 넣어 주지 않습니다. `_Sidebar`를 안 고치면 페이지는 만들어져도 왼쪽 목차에 안 보이고, 삭제한 페이지는 목차에 깨진 링크로 남습니다.
 
-## 저장소 문서(`docs/`)와의 차이
-
-이 위키와 별개로, 저장소 안에도 `docs/` 문서 사이트가 있습니다. 작성법은 [GITHUB_GUIDE](https://github.com/ai-agent-study-group/german-legal-agent/blob/main/docs/GITHUB_GUIDE.md)를 참고하세요.
-
-- **위키:** 저장과 동시에 반영, PR 없음. 구조·역할·회의 등 함께 보는 안내에 사용
-- **`docs/`:** `main`에 직접 저장(문서만) 또는 PR. 직군별 작업 메모·기술 기록에 사용
+![페이지 추가·삭제는 _Sidebar(목차)도 같이 고쳐야 목차에 보인다는 흐름](assets/github-guide/wiki-sidebar.svg)
 
 ## 웹에서 수정
 
@@ -33,7 +28,7 @@
 여러 문서를 한꺼번에 고칠 때는 위키 저장소를 clone해서 작업합니다.
 
 ```
-git clone https://github.com/ai-agent-study-group/german-legal-agent.wiki.git
+git clone https://github.com/ai-agent-study-group/job-matching-agent.wiki.git
 ```
 
 - 파일 이름은 `페이지 제목.md`이며 띄어쓰기는 `-`로 씁니다.
@@ -52,5 +47,5 @@ git push origin master
 
 ## 회의록
 
-- 제목은 `YYYY-MM-DD 제목` 형식입니다. 파일은 `YYYY-MM-DD-제목.md`.
-- [[회의록 양식]]을 복사해 작성하고 사이드바 **회의기록**에 추가합니다.
+- 제목은 `YYYY-MM-DD 회의` 형식입니다. 파일은 `YYYY-MM-DD-회의.md`.
+- [[회의록 양식]]을 복사해 작성하고 [[회의기록]] 목록과 사이드바에 추가합니다.
