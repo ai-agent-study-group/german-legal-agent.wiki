@@ -1,1 +1,1 @@
-[🏠 Home](Home) · [🐙 GitHub Repo](https://github.com/ai-agent-study-group/german-legal-agent) · [📋 Project Board](https://github.com/orgs/ai-agent-study-group/projects) · [💬 Discord](https://discord.gg/vZv3Rtkqp)
+[🏠 Home](Home) · [🌐 Live Demo](https://german-legal-agent.vercel.app/) · [🐙 GitHub Repo](https://github.com/ai-agent-study-group/german-legal-agent) · [📋 Project Board](https://github.com/orgs/ai-agent-study-group/projects) · [💬 Discord](https://discord.gg/vZv3Rtkqp)
