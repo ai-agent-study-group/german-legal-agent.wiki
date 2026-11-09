@@ -26,7 +26,7 @@
 여러 문서를 한꺼번에 고칠 때는 위키 저장소를 clone해서 작업합니다.
 
 ```
-git clone https://github.com/ai-agent-study-group/job-matching-agent.wiki.git
+git clone https://github.com/ai-agent-study-group/german-legal-agent.wiki.git
 ```
 
 - 파일 이름은 `페이지 제목.md`이며 띄어쓰기는 `-`로 씁니다.
